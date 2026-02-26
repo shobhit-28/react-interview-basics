@@ -1,0 +1,23 @@
+export const nameArr = [
+        "Aarav",
+        "Vivaan",
+        "Aditya",
+        "Arjun",
+        "Krishna",
+        "Rohan",
+        "Ishaan",
+        "Rahul",
+        "Karan",
+        "Siddharth",
+        "Ananya",
+        "Diya",
+        "Priya",
+        "Sneha",
+        "Aisha",
+        "Kavya",
+        "Pooja",
+        "Meera",
+        "Riya",
+        "Tanvi",
+        "Shobhit"
+    ];
